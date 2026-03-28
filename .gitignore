@@ -1,0 +1,56 @@
+# ===============================
+# 🐍 Python
+# ===============================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+.venv/
+venv/
+
+# Environment variables
+.env
+
+# ===============================
+# 🧠 Model Weights (Heavy Files)
+# ===============================
+*.pt
+*.pth
+*.h5
+
+# ===============================
+# 📊 Training Runs / Logs
+# ===============================
+runs/
+
+# ===============================
+# 📁 Dataset (Heavy - ignore actual data, keep structure)
+# ===============================
+dataset/**
+
+# Allow empty folders (keep structure)
+!dataset/**/
+!**/.gitkeep
+
+# ===============================
+# 📤 Outputs (Generated Files)
+# ===============================
+outputs/
+
+# ===============================
+# ⚙️ IDE / Editor
+# ===============================
+.vscode/
+
+# ===============================
+# 🖥️ OS Files
+# ===============================
+.DS_Store
+Thumbs.db
+
+# ===============================
+# 📝 Logs
+# ===============================
+*.log

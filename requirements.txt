@@ -1,0 +1,19 @@
+# ── Core ─────────────────────────────────────────────
+ultralytics>=8.0.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+torch>=2.0.0
+torchvision>=0.15.0
+
+# ── GUI ──────────────────────────────────────────────
+PyQt5>=5.15.0
+
+# ── Alerts (optional) ────────────────────────────────
+twilio>=8.0.0          # SMS alerts  — comment out if not needed
+
+# ── Report export ─────────────────────────────────────
+# (json and csv are stdlib, no install needed)
+
+# ── Utilities ─────────────────────────────────────────
+tqdm>=4.65.0
+Pillow>=10.0.0
